@@ -1,2 +1,0 @@
-# SimonOCPhotography.github.io
-website

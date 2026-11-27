@@ -1,22 +1,63 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SimonOCPhotography</title>
-    <link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simon O'Connor</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <nav class="topbar">
-        <ul>
-            <li><a href="#">Home</a></li>
-            <li><a href="#">Portfolio</a></li>
-            <li><a href="#">Contact</a></li>
-        </ul>
+  <header class="topbar">
+    <nav class="topbar-nav">
+      <div class="topbar-left">
+        <a href="index.html" class="topbar-link">SIMON O'CONNOR</a>
+      </div>
+      <ul class="topbar-right">
+        <li><a href="projects.html" class="topbar-link">PROJECTS</a></li>
+        <li><a href="about.html" class="topbar-link">ABOUT</a></li>
+        <li><a href="contacts.html" class="topbar-link">CONTACT</a></li>
+      </ul>
     </nav>
+  </header>
+  <main class="main">
+    <div class="slideshow-container">
+      <div class="carousel-track">
+        <div class="slide">
+          <a href="project1.html" class="slide-link">
+            <img src="Pictures/15853.jpg" alt="Project 1" class="slide-image">
+            <div class="slide-overlay">
+              <span class="slide-title">Project 1</span>
+            </div>
+          </a>
+        </div>
 
-    <footer>
-        <p>&copy; 2026 Simon O'Connor. All rights reserved.</p>
-    </footer>
+        <div class="slide">
+          <a href="project2.html" class="slide-link">
+            <img src="Pictures/15854.jpg" alt="Project 2" class="slide-image">
+            <div class="slide-overlay">
+              <span class="slide-title">Project 2</span>
+            </div>
+          </a>
+        </div>
+
+        <div class="slide">
+          <a href="project3.html" class="slide-link">
+            <img src="Pictures/15852.jpg" alt="Project 3" class="slide-image">
+            <div class="slide-overlay">
+              <span class="slide-title">Project 3</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="dots-container">
+      <button class="dot active" data-index="0" aria-label="Slide 1"></button>
+      <button class="dot" data-index="1" aria-label="Slide 2"></button>
+      <button class="dot" data-index="2" aria-label="Slide 3"></button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
 </body>
 </html>
